@@ -1,0 +1,1399 @@
+{
+ "note": "Fictional papers for the demo and tests. None of these is a real publication.",
+ "topic": "AI for agriculture",
+ "papers": [
+  {
+   "title": "Lightweight CNN for maize leaf disease detection on smartphones [sample 1]",
+   "abstract": "We train a convolutional neural network on 5743 labelled leaf images of maize to detect fungal and bacterial disease. The model reaches 90% accuracy and runs offline on Android phones in under 200 ms. Grad-CAM heat maps show the network attends to lesions and spots on the leaf surface. We release a dataset of diseased and healthy leaves photographed in farms.",
+   "authors": [
+    "Ravi Khan",
+    "Sameer Joshi",
+    "Meera Ansari"
+   ],
+   "year": 2024,
+   "venue": "Computers and Electronics in Agriculture (sample)",
+   "citations": 4,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "disease"
+   ]
+  },
+  {
+   "title": "Transfer learning for chilli blight classification from field images [sample 2]",
+   "abstract": "We release a dataset of diseased and healthy leaves photographed in farms. We train a convolutional neural network on 2736 labelled leaf images of chilli to detect fungal and bacterial disease. The model reaches 97% accuracy and runs offline on Android phones in under 200 ms. Images captured with low-cost smartphones under field lighting are augmented with rotation and colour jitter.",
+   "authors": [
+    "Ravi Patel",
+    "Vikram Joshi",
+    "Kavya Reddy"
+   ],
+   "year": 2019,
+   "venue": "Computers and Electronics in Agriculture (sample)",
+   "citations": 7,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "disease"
+   ]
+  },
+  {
+   "title": "Vision transformer for early sugarcane rust detection [sample 3]",
+   "abstract": "We train a convolutional neural network on 6722 labelled leaf images of sugarcane to detect fungal and bacterial disease. We release a dataset of diseased and healthy leaves photographed in farms. The model reaches 85% accuracy and runs offline on Android phones in under 200 ms. Grad-CAM heat maps show the network attends to lesions and spots on the leaf surface.",
+   "authors": [
+    "Karan Joshi",
+    "Zoya Rao",
+    "Neha Rao",
+    "Nikhil Menon",
+    "Rohit Das"
+   ],
+   "year": 2023,
+   "venue": "Computers and Electronics in Agriculture (sample)",
+   "citations": 10,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "disease"
+   ]
+  },
+  {
+   "title": "Few-shot learning of potato leaf spot from farmer photos [sample 4]",
+   "abstract": "Grad-CAM heat maps show the network attends to lesions and spots on the leaf surface. The model reaches 93% accuracy and runs offline on Android phones in under 200 ms. We release a dataset of diseased and healthy leaves photographed in farms. We train a convolutional neural network on 3482 labelled leaf images of potato to detect fungal and bacterial disease.",
+   "authors": [
+    "Arjun Qureshi",
+    "Kavya Siddiqui",
+    "Sameer Iyer",
+    "Meera Qureshi",
+    "Zoya Singh"
+   ],
+   "year": 2020,
+   "venue": "Computers and Electronics in Agriculture (sample)",
+   "citations": 8,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "disease"
+   ]
+  },
+  {
+   "title": "Lightweight CNN for soybean leaf disease detection on smartphones [sample 5]",
+   "abstract": "We train a convolutional neural network on 3053 labelled leaf images of soybean to detect fungal and bacterial disease. We release a dataset of diseased and healthy leaves photographed in farms. The model reaches 97% accuracy and runs offline on Android phones in under 200 ms. Images captured with low-cost smartphones under field lighting are augmented with rotation and colour jitter.",
+   "authors": [
+    "Vikram Bose",
+    "Nikhil Sharma",
+    "Ananya Singh",
+    "Arjun Reddy",
+    "Faisal Iyer"
+   ],
+   "year": 2023,
+   "venue": "Computers and Electronics in Agriculture (sample)",
+   "citations": 4,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "disease"
+   ]
+  },
+  {
+   "title": "Transfer learning for cotton blight classification from field images with explainable AI [sample 6]",
+   "abstract": "Images captured with low-cost smartphones under field lighting are augmented with rotation and colour jitter. Grad-CAM heat maps show the network attends to lesions and spots on the leaf surface. We release a dataset of diseased and healthy leaves photographed in farms. The model reaches 90% accuracy and runs offline on Android phones in under 200 ms.",
+   "authors": [
+    "Karan Gupta",
+    "Sameer Singh",
+    "Priya Ansari",
+    "Kavya Khan",
+    "Arjun Patel"
+   ],
+   "year": 2024,
+   "venue": "Computers and Electronics in Agriculture (sample)",
+   "citations": 4,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "disease"
+   ]
+  },
+  {
+   "title": "Vision transformer for early potato rust detection in India [sample 7]",
+   "abstract": "Images captured with low-cost smartphones under field lighting are augmented with rotation and colour jitter. Grad-CAM heat maps show the network attends to lesions and spots on the leaf surface. The model reaches 97% accuracy and runs offline on Android phones in under 200 ms. We release a dataset of diseased and healthy leaves photographed in farms.",
+   "authors": [
+    "Kavya Iyer",
+    "Ananya Bose",
+    "Priya Bose",
+    "Priya Reddy"
+   ],
+   "year": 2023,
+   "venue": "Computers and Electronics in Agriculture (sample)",
+   "citations": 6,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "disease"
+   ]
+  },
+  {
+   "title": "Few-shot learning of chilli leaf spot from farmer photos in India [sample 8]",
+   "abstract": "The model reaches 85% accuracy and runs offline on Android phones in under 200 ms. We train a convolutional neural network on 7045 labelled leaf images of chilli to detect fungal and bacterial disease. Grad-CAM heat maps show the network attends to lesions and spots on the leaf surface. We release a dataset of diseased and healthy leaves photographed in farms.",
+   "authors": [
+    "Nikhil Sharma",
+    "Meera Nair"
+   ],
+   "year": 2023,
+   "venue": "Computers and Electronics in Agriculture (sample)",
+   "citations": 8,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "disease"
+   ]
+  },
+  {
+   "title": "Lightweight CNN for tomato leaf disease detection on smartphones under climate variability [sample 9]",
+   "abstract": "Grad-CAM heat maps show the network attends to lesions and spots on the leaf surface. We release a dataset of diseased and healthy leaves photographed in farms. Images captured with low-cost smartphones under field lighting are augmented with rotation and colour jitter. The model reaches 93% accuracy and runs offline on Android phones in under 200 ms.",
+   "authors": [
+    "Imran Qureshi",
+    "Sneha Siddiqui",
+    "Arjun Sharma"
+   ],
+   "year": 2021,
+   "venue": "Computers and Electronics in Agriculture (sample)",
+   "citations": 4,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "disease"
+   ]
+  },
+  {
+   "title": "Transfer learning for sugarcane blight classification from field images using open data [sample 10]",
+   "abstract": "The model reaches 95% accuracy and runs offline on Android phones in under 200 ms. We train a convolutional neural network on 5603 labelled leaf images of sugarcane to detect fungal and bacterial disease. We release a dataset of diseased and healthy leaves photographed in farms. Images captured with low-cost smartphones under field lighting are augmented with rotation and colour jitter.",
+   "authors": [
+    "Nikhil Ansari",
+    "Karan Qureshi",
+    "Rohit Nair"
+   ],
+   "year": 2023,
+   "venue": "Computers and Electronics in Agriculture (sample)",
+   "citations": 14,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "disease"
+   ]
+  },
+  {
+   "title": "Vision transformer for early chilli rust detection for smallholders [sample 11]",
+   "abstract": "We train a convolutional neural network on 7350 labelled leaf images of chilli to detect fungal and bacterial disease. The model reaches 92% accuracy and runs offline on Android phones in under 200 ms. Images captured with low-cost smartphones under field lighting are augmented with rotation and colour jitter. Grad-CAM heat maps show the network attends to lesions and spots on the leaf surface.",
+   "authors": [
+    "Ananya Singh",
+    "Nikhil Khan",
+    "Rohit Reddy",
+    "Rohit Siddiqui"
+   ],
+   "year": 2021,
+   "venue": "Computers and Electronics in Agriculture (sample)",
+   "citations": 4,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "disease"
+   ]
+  },
+  {
+   "title": "Few-shot learning of potato leaf spot from farmer photos [sample 12]",
+   "abstract": "We train a convolutional neural network on 862 labelled leaf images of potato to detect fungal and bacterial disease. We release a dataset of diseased and healthy leaves photographed in farms. Images captured with low-cost smartphones under field lighting are augmented with rotation and colour jitter. Grad-CAM heat maps show the network attends to lesions and spots on the leaf surface.",
+   "authors": [
+    "Sameer Qureshi",
+    "Meera Bose",
+    "Ananya Bose"
+   ],
+   "year": 2022,
+   "venue": "Computers and Electronics in Agriculture (sample)",
+   "citations": 11,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "disease"
+   ]
+  },
+  {
+   "title": "Lightweight CNN for wheat leaf disease detection on smartphones with explainable AI [sample 13]",
+   "abstract": "Images captured with low-cost smartphones under field lighting are augmented with rotation and colour jitter. Grad-CAM heat maps show the network attends to lesions and spots on the leaf surface. The model reaches 86% accuracy and runs offline on Android phones in under 200 ms. We release a dataset of diseased and healthy leaves photographed in farms.",
+   "authors": [
+    "Asha Sharma",
+    "Imran Patel",
+    "Sameer Nair"
+   ],
+   "year": 2020,
+   "venue": "Computers and Electronics in Agriculture (sample)",
+   "citations": 15,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "disease"
+   ]
+  },
+  {
+   "title": "Transfer learning for potato blight classification from field images in India [sample 14]",
+   "abstract": "The model reaches 87% accuracy and runs offline on Android phones in under 200 ms. We release a dataset of diseased and healthy leaves photographed in farms. Grad-CAM heat maps show the network attends to lesions and spots on the leaf surface. Images captured with low-cost smartphones under field lighting are augmented with rotation and colour jitter.",
+   "authors": [
+    "Nikhil Rao",
+    "Neha Joshi"
+   ],
+   "year": 2024,
+   "venue": "Computers and Electronics in Agriculture (sample)",
+   "citations": 15,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "disease"
+   ]
+  },
+  {
+   "title": "Vision transformer for early sugarcane rust detection with explainable AI [sample 15]",
+   "abstract": "Images captured with low-cost smartphones under field lighting are augmented with rotation and colour jitter. We train a convolutional neural network on 18226 labelled leaf images of sugarcane to detect fungal and bacterial disease. Grad-CAM heat maps show the network attends to lesions and spots on the leaf surface. The model reaches 86% accuracy and runs offline on Android phones in under 200 ms.",
+   "authors": [
+    "Karan Iyer",
+    "Zoya Siddiqui"
+   ],
+   "year": 2020,
+   "venue": "Computers and Electronics in Agriculture (sample)",
+   "citations": 13,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "disease"
+   ]
+  },
+  {
+   "title": "Few-shot learning of wheat leaf spot from farmer photos in India [sample 16]",
+   "abstract": "Grad-CAM heat maps show the network attends to lesions and spots on the leaf surface. We train a convolutional neural network on 8942 labelled leaf images of wheat to detect fungal and bacterial disease. We release a dataset of diseased and healthy leaves photographed in farms. Images captured with low-cost smartphones under field lighting are augmented with rotation and colour jitter.",
+   "authors": [
+    "Sneha Rao",
+    "Divya Siddiqui",
+    "Divya Ansari"
+   ],
+   "year": 2021,
+   "venue": "Computers and Electronics in Agriculture (sample)",
+   "citations": 10,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "disease"
+   ]
+  },
+  {
+   "title": "Satellite remote sensing for cotton yield prediction at district scale [sample 17]",
+   "abstract": "Gradient boosting and random forest baselines are compared across 19134 districts and seasons. We forecast cotton yield from Sentinel-2 and Landsat multispectral imagery and vegetation indices such as NDVI and EVI. Rainfall, temperature and soil moisture reanalysis data are fused with the satellite time series. A recurrent LSTM network predicts district yield two months before harvest with an RMSE of 0.77 tonnes per hectare.",
+   "authors": [
+    "Sameer Khan",
+    "Fatima Menon",
+    "Imran Patel"
+   ],
+   "year": 2021,
+   "venue": "Remote Sensing of Environment (sample)",
+   "citations": 34,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "yield"
+   ]
+  },
+  {
+   "title": "Sentinel-2 NDVI time series and LSTM for maize yield forecasting [sample 18]",
+   "abstract": "We forecast maize yield from Sentinel-2 and Landsat multispectral imagery and vegetation indices such as NDVI and EVI. Gradient boosting and random forest baselines are compared across 5485 districts and seasons. Rainfall, temperature and soil moisture reanalysis data are fused with the satellite time series. Results support crop insurance and food security planning.",
+   "authors": [
+    "Arjun Joshi",
+    "Divya Bose",
+    "Zoya Joshi"
+   ],
+   "year": 2024,
+   "venue": "Remote Sensing of Environment (sample)",
+   "citations": 4,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "yield"
+   ]
+  },
+  {
+   "title": "Combining weather and vegetation indices to estimate maize production [sample 19]",
+   "abstract": "Gradient boosting and random forest baselines are compared across 3821 districts and seasons. We forecast maize yield from Sentinel-2 and Landsat multispectral imagery and vegetation indices such as NDVI and EVI. Rainfall, temperature and soil moisture reanalysis data are fused with the satellite time series. A recurrent LSTM network predicts district yield two months before harvest with an RMSE of 0.42 tonnes per hectare.",
+   "authors": [
+    "Divya Khan",
+    "Imran Ansari",
+    "Imran Khan",
+    "Sneha Gupta"
+   ],
+   "year": 2022,
+   "venue": "Remote Sensing of Environment (sample)",
+   "citations": 4,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "yield"
+   ]
+  },
+  {
+   "title": "Random forest yield models from multispectral satellite imagery of tomato [sample 20]",
+   "abstract": "A recurrent LSTM network predicts district yield two months before harvest with an RMSE of 0.28 tonnes per hectare. Gradient boosting and random forest baselines are compared across 9661 districts and seasons. We forecast tomato yield from Sentinel-2 and Landsat multispectral imagery and vegetation indices such as NDVI and EVI. Rainfall, temperature and soil moisture reanalysis data are fused with the satellite time series.",
+   "authors": [
+    "Sneha Iyer",
+    "Arjun Joshi"
+   ],
+   "year": 2023,
+   "venue": "Remote Sensing of Environment (sample)",
+   "citations": 22,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "yield"
+   ]
+  },
+  {
+   "title": "Satellite remote sensing for cotton yield prediction at district scale in India [sample 21]",
+   "abstract": "We forecast cotton yield from Sentinel-2 and Landsat multispectral imagery and vegetation indices such as NDVI and EVI. A recurrent LSTM network predicts district yield two months before harvest with an RMSE of 0.36 tonnes per hectare. Results support crop insurance and food security planning. Rainfall, temperature and soil moisture reanalysis data are fused with the satellite time series.",
+   "authors": [
+    "Sneha Patel",
+    "Ravi Ansari",
+    "Imran Das",
+    "Sneha Iyer",
+    "Arjun Nair"
+   ],
+   "year": 2017,
+   "venue": "Remote Sensing of Environment (sample)",
+   "citations": 31,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "yield"
+   ]
+  },
+  {
+   "title": "Sentinel-2 NDVI time series and LSTM for cotton yield forecasting for smallholders [sample 22]",
+   "abstract": "We forecast cotton yield from Sentinel-2 and Landsat multispectral imagery and vegetation indices such as NDVI and EVI. A recurrent LSTM network predicts district yield two months before harvest with an RMSE of 0.5 tonnes per hectare. Results support crop insurance and food security planning. Gradient boosting and random forest baselines are compared across 10301 districts and seasons.",
+   "authors": [
+    "Divya Siddiqui",
+    "Rohit Rao",
+    "Imran Joshi"
+   ],
+   "year": 2018,
+   "venue": "Remote Sensing of Environment (sample)",
+   "citations": 9,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "yield"
+   ]
+  },
+  {
+   "title": "Combining weather and vegetation indices to estimate sugarcane production at scale [sample 23]",
+   "abstract": "Rainfall, temperature and soil moisture reanalysis data are fused with the satellite time series. Gradient boosting and random forest baselines are compared across 17403 districts and seasons. Results support crop insurance and food security planning. We forecast sugarcane yield from Sentinel-2 and Landsat multispectral imagery and vegetation indices such as NDVI and EVI.",
+   "authors": [
+    "Meera Gupta",
+    "Sameer Das"
+   ],
+   "year": 2024,
+   "venue": "Remote Sensing of Environment (sample)",
+   "citations": 4,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "yield"
+   ]
+  },
+  {
+   "title": "Random forest yield models from multispectral satellite imagery of chilli under climate variability [sample 24]",
+   "abstract": "A recurrent LSTM network predicts district yield two months before harvest with an RMSE of 0.38 tonnes per hectare. Gradient boosting and random forest baselines are compared across 8736 districts and seasons. We forecast chilli yield from Sentinel-2 and Landsat multispectral imagery and vegetation indices such as NDVI and EVI. Rainfall, temperature and soil moisture reanalysis data are fused with the satellite time series.",
+   "authors": [
+    "Karan Qureshi",
+    "Rohit Iyer",
+    "Vikram Nair",
+    "Nikhil Das"
+   ],
+   "year": 2021,
+   "venue": "Remote Sensing of Environment (sample)",
+   "citations": 4,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "yield"
+   ]
+  },
+  {
+   "title": "Satellite remote sensing for chilli yield prediction at district scale: a case study [sample 25]",
+   "abstract": "We forecast chilli yield from Sentinel-2 and Landsat multispectral imagery and vegetation indices such as NDVI and EVI. Results support crop insurance and food security planning. Rainfall, temperature and soil moisture reanalysis data are fused with the satellite time series. Gradient boosting and random forest baselines are compared across 16353 districts and seasons.",
+   "authors": [
+    "Priya Sharma",
+    "Vikram Menon"
+   ],
+   "year": 2020,
+   "venue": "Remote Sensing of Environment (sample)",
+   "citations": 8,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "yield"
+   ]
+  },
+  {
+   "title": "Sentinel-2 NDVI time series and LSTM for wheat yield forecasting with explainable AI [sample 26]",
+   "abstract": "Results support crop insurance and food security planning. Rainfall, temperature and soil moisture reanalysis data are fused with the satellite time series. We forecast wheat yield from Sentinel-2 and Landsat multispectral imagery and vegetation indices such as NDVI and EVI. Gradient boosting and random forest baselines are compared across 13563 districts and seasons.",
+   "authors": [
+    "Divya Sharma",
+    "Neha Ansari",
+    "Meera Sharma"
+   ],
+   "year": 2023,
+   "venue": "Remote Sensing of Environment (sample)",
+   "citations": 4,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "yield"
+   ]
+  },
+  {
+   "title": "Combining weather and vegetation indices to estimate maize production: a case study [sample 27]",
+   "abstract": "Results support crop insurance and food security planning. Rainfall, temperature and soil moisture reanalysis data are fused with the satellite time series. Gradient boosting and random forest baselines are compared across 13141 districts and seasons. A recurrent LSTM network predicts district yield two months before harvest with an RMSE of 0.47 tonnes per hectare.",
+   "authors": [
+    "Divya Khan",
+    "Divya Khan"
+   ],
+   "year": 2017,
+   "venue": "Remote Sensing of Environment (sample)",
+   "citations": 11,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "yield"
+   ]
+  },
+  {
+   "title": "Random forest yield models from multispectral satellite imagery of onion under climate variability [sample 28]",
+   "abstract": "Rainfall, temperature and soil moisture reanalysis data are fused with the satellite time series. Gradient boosting and random forest baselines are compared across 3239 districts and seasons. Results support crop insurance and food security planning. A recurrent LSTM network predicts district yield two months before harvest with an RMSE of 0.36 tonnes per hectare.",
+   "authors": [
+    "Ravi Nair",
+    "Meera Patel",
+    "Zoya Gupta",
+    "Vikram Patel"
+   ],
+   "year": 2019,
+   "venue": "Remote Sensing of Environment (sample)",
+   "citations": 4,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "yield"
+   ]
+  },
+  {
+   "title": "Satellite remote sensing for rice yield prediction at district scale [sample 29]",
+   "abstract": "A recurrent LSTM network predicts district yield two months before harvest with an RMSE of 0.26 tonnes per hectare. Results support crop insurance and food security planning. Rainfall, temperature and soil moisture reanalysis data are fused with the satellite time series. Gradient boosting and random forest baselines are compared across 9607 districts and seasons.",
+   "authors": [
+    "Karan Nair",
+    "Vikram Khan"
+   ],
+   "year": 2022,
+   "venue": "Remote Sensing of Environment (sample)",
+   "citations": 33,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "yield"
+   ]
+  },
+  {
+   "title": "Sentinel-2 NDVI time series and LSTM for rice yield forecasting under climate variability [sample 30]",
+   "abstract": "Gradient boosting and random forest baselines are compared across 15839 districts and seasons. Rainfall, temperature and soil moisture reanalysis data are fused with the satellite time series. We forecast rice yield from Sentinel-2 and Landsat multispectral imagery and vegetation indices such as NDVI and EVI. A recurrent LSTM network predicts district yield two months before harvest with an RMSE of 0.69 tonnes per hectare.",
+   "authors": [
+    "Divya Gupta",
+    "Nikhil Patel",
+    "Tariq Gupta"
+   ],
+   "year": 2023,
+   "venue": "Remote Sensing of Environment (sample)",
+   "citations": 21,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "yield"
+   ]
+  },
+  {
+   "title": "Combining weather and vegetation indices to estimate maize production for smallholders [sample 31]",
+   "abstract": "We forecast maize yield from Sentinel-2 and Landsat multispectral imagery and vegetation indices such as NDVI and EVI. Gradient boosting and random forest baselines are compared across 17114 districts and seasons. A recurrent LSTM network predicts district yield two months before harvest with an RMSE of 0.73 tonnes per hectare. Rainfall, temperature and soil moisture reanalysis data are fused with the satellite time series.",
+   "authors": [
+    "Sameer Singh",
+    "Priya Qureshi",
+    "Imran Qureshi"
+   ],
+   "year": 2022,
+   "venue": "Remote Sensing of Environment (sample)",
+   "citations": 4,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "yield"
+   ]
+  },
+  {
+   "title": "Random forest yield models from multispectral satellite imagery of maize at scale [sample 32]",
+   "abstract": "A recurrent LSTM network predicts district yield two months before harvest with an RMSE of 0.32 tonnes per hectare. Results support crop insurance and food security planning. Rainfall, temperature and soil moisture reanalysis data are fused with the satellite time series. We forecast maize yield from Sentinel-2 and Landsat multispectral imagery and vegetation indices such as NDVI and EVI.",
+   "authors": [
+    "Nikhil Joshi",
+    "Sneha Iyer"
+   ],
+   "year": 2022,
+   "venue": "Remote Sensing of Environment (sample)",
+   "citations": 5,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "yield"
+   ]
+  },
+  {
+   "title": "IoT soil moisture sensors and reinforcement learning for smart irrigation of rice [sample 33]",
+   "abstract": "Sensor nodes run on solar power and an edge microcontroller makes decisions without the cloud. Compared with fixed schedules, water use falls by 25% without loss of yield. We deploy a wireless sensor network of soil moisture, humidity and temperature probes connected over LoRaWAN. A reinforcement learning agent schedules drip irrigation valves to keep root-zone moisture in range.",
+   "authors": [
+    "Asha Bose",
+    "Karan Nair",
+    "Meera Iyer",
+    "Sameer Rao",
+    "Tariq Patel"
+   ],
+   "year": 2023,
+   "venue": "Agricultural Water Management (sample)",
+   "citations": 8,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "irrigation"
+   ]
+  },
+  {
+   "title": "Low-power LoRa sensor network for precision drip irrigation [sample 34]",
+   "abstract": "Sensor nodes run on solar power and an edge microcontroller makes decisions without the cloud. Evapotranspiration estimates from weather stations guide the controller. A reinforcement learning agent schedules drip irrigation valves to keep root-zone moisture in range. Compared with fixed schedules, water use falls by 35% without loss of yield.",
+   "authors": [
+    "Priya Ansari",
+    "Vikram Siddiqui",
+    "Karan Bose",
+    "Imran Das"
+   ],
+   "year": 2020,
+   "venue": "Agricultural Water Management (sample)",
+   "citations": 8,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "irrigation"
+   ]
+  },
+  {
+   "title": "Edge computing controller for water-saving irrigation scheduling [sample 35]",
+   "abstract": "Sensor nodes run on solar power and an edge microcontroller makes decisions without the cloud. Compared with fixed schedules, water use falls by 33% without loss of yield. A reinforcement learning agent schedules drip irrigation valves to keep root-zone moisture in range. Evapotranspiration estimates from weather stations guide the controller.",
+   "authors": [
+    "Rohit Khan",
+    "Arjun Qureshi",
+    "Karan Khan"
+   ],
+   "year": 2019,
+   "venue": "Agricultural Water Management (sample)",
+   "citations": 5,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "irrigation"
+   ]
+  },
+  {
+   "title": "Predicting evapotranspiration with sensors and machine learning for maize fields [sample 36]",
+   "abstract": "Sensor nodes run on solar power and an edge microcontroller makes decisions without the cloud. Evapotranspiration estimates from weather stations guide the controller. A reinforcement learning agent schedules drip irrigation valves to keep root-zone moisture in range. We deploy a wireless sensor network of soil moisture, humidity and temperature probes connected over LoRaWAN.",
+   "authors": [
+    "Ravi Siddiqui",
+    "Sneha Singh",
+    "Kavya Nair",
+    "Meera Gupta"
+   ],
+   "year": 2021,
+   "venue": "Agricultural Water Management (sample)",
+   "citations": 22,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "irrigation"
+   ]
+  },
+  {
+   "title": "IoT soil moisture sensors and reinforcement learning for smart irrigation of chilli at scale [sample 37]",
+   "abstract": "We deploy a wireless sensor network of soil moisture, humidity and temperature probes connected over LoRaWAN. A reinforcement learning agent schedules drip irrigation valves to keep root-zone moisture in range. Evapotranspiration estimates from weather stations guide the controller. Sensor nodes run on solar power and an edge microcontroller makes decisions without the cloud.",
+   "authors": [
+    "Neha Siddiqui",
+    "Asha Khan",
+    "Priya Rao",
+    "Ananya Ansari",
+    "Imran Ansari"
+   ],
+   "year": 2022,
+   "venue": "Agricultural Water Management (sample)",
+   "citations": 4,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "irrigation"
+   ]
+  },
+  {
+   "title": "Low-power LoRa sensor network for precision drip irrigation: a case study [sample 38]",
+   "abstract": "A reinforcement learning agent schedules drip irrigation valves to keep root-zone moisture in range. Evapotranspiration estimates from weather stations guide the controller. Compared with fixed schedules, water use falls by 19% without loss of yield. We deploy a wireless sensor network of soil moisture, humidity and temperature probes connected over LoRaWAN.",
+   "authors": [
+    "Kavya Gupta",
+    "Divya Joshi",
+    "Imran Reddy",
+    "Meera Menon"
+   ],
+   "year": 2022,
+   "venue": "Agricultural Water Management (sample)",
+   "citations": 7,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "irrigation"
+   ]
+  },
+  {
+   "title": "Edge computing controller for water-saving irrigation scheduling for smallholders [sample 39]",
+   "abstract": "Evapotranspiration estimates from weather stations guide the controller. Compared with fixed schedules, water use falls by 37% without loss of yield. A reinforcement learning agent schedules drip irrigation valves to keep root-zone moisture in range. Sensor nodes run on solar power and an edge microcontroller makes decisions without the cloud.",
+   "authors": [
+    "Faisal Ansari",
+    "Karan Ansari",
+    "Asha Joshi"
+   ],
+   "year": 2023,
+   "venue": "Agricultural Water Management (sample)",
+   "citations": 10,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "irrigation"
+   ]
+  },
+  {
+   "title": "Predicting evapotranspiration with sensors and machine learning for cotton fields in India [sample 40]",
+   "abstract": "We deploy a wireless sensor network of soil moisture, humidity and temperature probes connected over LoRaWAN. Compared with fixed schedules, water use falls by 39% without loss of yield. Evapotranspiration estimates from weather stations guide the controller. A reinforcement learning agent schedules drip irrigation valves to keep root-zone moisture in range.",
+   "authors": [
+    "Faisal Iyer",
+    "Zoya Joshi",
+    "Nikhil Bose"
+   ],
+   "year": 2023,
+   "venue": "Agricultural Water Management (sample)",
+   "citations": 4,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "irrigation"
+   ]
+  },
+  {
+   "title": "IoT soil moisture sensors and reinforcement learning for smart irrigation of cotton: a case study [sample 41]",
+   "abstract": "A reinforcement learning agent schedules drip irrigation valves to keep root-zone moisture in range. Evapotranspiration estimates from weather stations guide the controller. Sensor nodes run on solar power and an edge microcontroller makes decisions without the cloud. We deploy a wireless sensor network of soil moisture, humidity and temperature probes connected over LoRaWAN.",
+   "authors": [
+    "Imran Siddiqui",
+    "Tariq Das",
+    "Rohit Siddiqui",
+    "Sameer Iyer"
+   ],
+   "year": 2020,
+   "venue": "Agricultural Water Management (sample)",
+   "citations": 39,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "irrigation"
+   ]
+  },
+  {
+   "title": "Low-power LoRa sensor network for precision drip irrigation at scale [sample 42]",
+   "abstract": "We deploy a wireless sensor network of soil moisture, humidity and temperature probes connected over LoRaWAN. Evapotranspiration estimates from weather stations guide the controller. Sensor nodes run on solar power and an edge microcontroller makes decisions without the cloud. A reinforcement learning agent schedules drip irrigation valves to keep root-zone moisture in range.",
+   "authors": [
+    "Imran Khan",
+    "Arjun Qureshi",
+    "Fatima Das",
+    "Divya Rao"
+   ],
+   "year": 2021,
+   "venue": "Agricultural Water Management (sample)",
+   "citations": 4,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "irrigation"
+   ]
+  },
+  {
+   "title": "Edge computing controller for water-saving irrigation scheduling using open data [sample 43]",
+   "abstract": "We deploy a wireless sensor network of soil moisture, humidity and temperature probes connected over LoRaWAN. Compared with fixed schedules, water use falls by 18% without loss of yield. A reinforcement learning agent schedules drip irrigation valves to keep root-zone moisture in range. Evapotranspiration estimates from weather stations guide the controller.",
+   "authors": [
+    "Priya Singh",
+    "Vikram Joshi",
+    "Meera Iyer"
+   ],
+   "year": 2022,
+   "venue": "Agricultural Water Management (sample)",
+   "citations": 10,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "irrigation"
+   ]
+  },
+  {
+   "title": "Predicting evapotranspiration with sensors and machine learning for potato fields using open data [sample 44]",
+   "abstract": "Sensor nodes run on solar power and an edge microcontroller makes decisions without the cloud. We deploy a wireless sensor network of soil moisture, humidity and temperature probes connected over LoRaWAN. Compared with fixed schedules, water use falls by 28% without loss of yield. A reinforcement learning agent schedules drip irrigation valves to keep root-zone moisture in range.",
+   "authors": [
+    "Ravi Bose",
+    "Ravi Rao",
+    "Meera Iyer",
+    "Sneha Nair",
+    "Meera Qureshi"
+   ],
+   "year": 2020,
+   "venue": "Agricultural Water Management (sample)",
+   "citations": 5,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "irrigation"
+   ]
+  },
+  {
+   "title": "IoT soil moisture sensors and reinforcement learning for smart irrigation of maize in India [sample 45]",
+   "abstract": "Compared with fixed schedules, water use falls by 28% without loss of yield. We deploy a wireless sensor network of soil moisture, humidity and temperature probes connected over LoRaWAN. Evapotranspiration estimates from weather stations guide the controller. Sensor nodes run on solar power and an edge microcontroller makes decisions without the cloud.",
+   "authors": [
+    "Imran Siddiqui",
+    "Ananya Bose",
+    "Sneha Joshi"
+   ],
+   "year": 2018,
+   "venue": "Agricultural Water Management (sample)",
+   "citations": 14,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "irrigation"
+   ]
+  },
+  {
+   "title": "Low-power LoRa sensor network for precision drip irrigation [sample 46]",
+   "abstract": "A reinforcement learning agent schedules drip irrigation valves to keep root-zone moisture in range. Evapotranspiration estimates from weather stations guide the controller. Sensor nodes run on solar power and an edge microcontroller makes decisions without the cloud. Compared with fixed schedules, water use falls by 41% without loss of yield.",
+   "authors": [
+    "Divya Nair",
+    "Priya Das"
+   ],
+   "year": 2021,
+   "venue": "Agricultural Water Management (sample)",
+   "citations": 4,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "irrigation"
+   ]
+  },
+  {
+   "title": "Edge computing controller for water-saving irrigation scheduling in India [sample 47]",
+   "abstract": "We deploy a wireless sensor network of soil moisture, humidity and temperature probes connected over LoRaWAN. Evapotranspiration estimates from weather stations guide the controller. A reinforcement learning agent schedules drip irrigation valves to keep root-zone moisture in range. Sensor nodes run on solar power and an edge microcontroller makes decisions without the cloud.",
+   "authors": [
+    "Faisal Rao",
+    "Arjun Ansari",
+    "Kavya Joshi",
+    "Ananya Ansari",
+    "Karan Reddy"
+   ],
+   "year": 2020,
+   "venue": "Agricultural Water Management (sample)",
+   "citations": 12,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "irrigation"
+   ]
+  },
+  {
+   "title": "Predicting evapotranspiration with sensors and machine learning for cotton fields under climate variability [sample 48]",
+   "abstract": "A reinforcement learning agent schedules drip irrigation valves to keep root-zone moisture in range. Sensor nodes run on solar power and an edge microcontroller makes decisions without the cloud. We deploy a wireless sensor network of soil moisture, humidity and temperature probes connected over LoRaWAN. Compared with fixed schedules, water use falls by 26% without loss of yield.",
+   "authors": [
+    "Vikram Nair",
+    "Zoya Khan",
+    "Priya Gupta"
+   ],
+   "year": 2020,
+   "venue": "Agricultural Water Management (sample)",
+   "citations": 171,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "irrigation"
+   ]
+  },
+  {
+   "title": "Forecasting sugarcane mandi prices with deep learning and market arrivals [sample 49]",
+   "abstract": "We forecast wholesale sugarcane prices in regulated mandi markets from daily arrivals, past prices and festival calendars. Supply shocks from unseasonal rain cause the largest forecast errors. Accurate price forecasts help farmers decide when and where to sell produce. ARIMA, Prophet and LSTM models are compared on 18046 markets over several years.",
+   "authors": [
+    "Ananya Singh",
+    "Ravi Menon",
+    "Rohit Reddy"
+   ],
+   "year": 2024,
+   "venue": "Agricultural Economics (sample)",
+   "citations": 4,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "price"
+   ]
+  },
+  {
+   "title": "Price volatility prediction for vegetable markets using ARIMA and LSTM [sample 50]",
+   "abstract": "ARIMA, Prophet and LSTM models are compared on 19910 markets over several years. Accurate price forecasts help farmers decide when and where to sell produce. Adding news sentiment and diesel prices lowers mean absolute percentage error to 8.1%. Supply shocks from unseasonal rain cause the largest forecast errors.",
+   "authors": [
+    "Imran Singh",
+    "Fatima Iyer"
+   ],
+   "year": 2024,
+   "venue": "Agricultural Economics (sample)",
+   "citations": 5,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "price"
+   ]
+  },
+  {
+   "title": "Machine learning for agricultural commodity price forecasting from news and arrivals [sample 51]",
+   "abstract": "ARIMA, Prophet and LSTM models are compared on 2247 markets over several years. We forecast wholesale tomato prices in regulated mandi markets from daily arrivals, past prices and festival calendars. Supply shocks from unseasonal rain cause the largest forecast errors. Adding news sentiment and diesel prices lowers mean absolute percentage error to 8.8%.",
+   "authors": [
+    "Tariq Menon",
+    "Meera Nair",
+    "Ravi Siddiqui"
+   ],
+   "year": 2023,
+   "venue": "Agricultural Economics (sample)",
+   "citations": 7,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "price"
+   ]
+  },
+  {
+   "title": "Transformer models for wholesale wheat price prediction [sample 52]",
+   "abstract": "Supply shocks from unseasonal rain cause the largest forecast errors. We forecast wholesale wheat prices in regulated mandi markets from daily arrivals, past prices and festival calendars. Adding news sentiment and diesel prices lowers mean absolute percentage error to 8.4%. Accurate price forecasts help farmers decide when and where to sell produce.",
+   "authors": [
+    "Sameer Menon",
+    "Vikram Joshi",
+    "Ravi Menon",
+    "Neha Singh"
+   ],
+   "year": 2022,
+   "venue": "Agricultural Economics (sample)",
+   "citations": 6,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "price"
+   ]
+  },
+  {
+   "title": "Forecasting rice mandi prices with deep learning and market arrivals using open data [sample 53]",
+   "abstract": "Accurate price forecasts help farmers decide when and where to sell produce. ARIMA, Prophet and LSTM models are compared on 7261 markets over several years. Supply shocks from unseasonal rain cause the largest forecast errors. We forecast wholesale rice prices in regulated mandi markets from daily arrivals, past prices and festival calendars.",
+   "authors": [
+    "Neha Singh",
+    "Ananya Das",
+    "Kavya Sharma",
+    "Ravi Patel",
+    "Priya Khan"
+   ],
+   "year": 2024,
+   "venue": "Agricultural Economics (sample)",
+   "citations": 7,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "price"
+   ]
+  },
+  {
+   "title": "Price volatility prediction for vegetable markets using ARIMA and LSTM with explainable AI [sample 54]",
+   "abstract": "We forecast wholesale maize prices in regulated mandi markets from daily arrivals, past prices and festival calendars. Supply shocks from unseasonal rain cause the largest forecast errors. ARIMA, Prophet and LSTM models are compared on 5580 markets over several years. Adding news sentiment and diesel prices lowers mean absolute percentage error to 5.4%.",
+   "authors": [
+    "Vikram Patel",
+    "Ravi Siddiqui",
+    "Zoya Iyer"
+   ],
+   "year": 2024,
+   "venue": "Agricultural Economics (sample)",
+   "citations": 8,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "price"
+   ]
+  },
+  {
+   "title": "Machine learning for agricultural commodity price forecasting from news and arrivals: a case study [sample 55]",
+   "abstract": "Supply shocks from unseasonal rain cause the largest forecast errors. ARIMA, Prophet and LSTM models are compared on 6051 markets over several years. Accurate price forecasts help farmers decide when and where to sell produce. We forecast wholesale chilli prices in regulated mandi markets from daily arrivals, past prices and festival calendars.",
+   "authors": [
+    "Priya Das",
+    "Priya Singh"
+   ],
+   "year": 2023,
+   "venue": "Agricultural Economics (sample)",
+   "citations": 4,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "price"
+   ]
+  },
+  {
+   "title": "Transformer models for wholesale potato price prediction for smallholders [sample 56]",
+   "abstract": "Adding news sentiment and diesel prices lowers mean absolute percentage error to 9.4%. We forecast wholesale potato prices in regulated mandi markets from daily arrivals, past prices and festival calendars. ARIMA, Prophet and LSTM models are compared on 2146 markets over several years. Supply shocks from unseasonal rain cause the largest forecast errors.",
+   "authors": [
+    "Sameer Menon",
+    "Neha Ansari",
+    "Sameer Bose",
+    "Nikhil Rao"
+   ],
+   "year": 2023,
+   "venue": "Agricultural Economics (sample)",
+   "citations": 6,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "price"
+   ]
+  },
+  {
+   "title": "Forecasting tomato mandi prices with deep learning and market arrivals in India [sample 57]",
+   "abstract": "Supply shocks from unseasonal rain cause the largest forecast errors. Accurate price forecasts help farmers decide when and where to sell produce. We forecast wholesale tomato prices in regulated mandi markets from daily arrivals, past prices and festival calendars. ARIMA, Prophet and LSTM models are compared on 914 markets over several years.",
+   "authors": [
+    "Kavya Singh",
+    "Sameer Singh"
+   ],
+   "year": 2022,
+   "venue": "Agricultural Economics (sample)",
+   "citations": 4,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "price"
+   ]
+  },
+  {
+   "title": "Price volatility prediction for vegetable markets using ARIMA and LSTM in India [sample 58]",
+   "abstract": "Supply shocks from unseasonal rain cause the largest forecast errors. We forecast wholesale onion prices in regulated mandi markets from daily arrivals, past prices and festival calendars. Accurate price forecasts help farmers decide when and where to sell produce. ARIMA, Prophet and LSTM models are compared on 2132 markets over several years.",
+   "authors": [
+    "Asha Khan",
+    "Tariq Reddy",
+    "Fatima Patel"
+   ],
+   "year": 2023,
+   "venue": "Agricultural Economics (sample)",
+   "citations": 86,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "price"
+   ]
+  },
+  {
+   "title": "Machine learning for agricultural commodity price forecasting from news and arrivals under climate variability [sample 59]",
+   "abstract": "Adding news sentiment and diesel prices lowers mean absolute percentage error to 4.5%. Supply shocks from unseasonal rain cause the largest forecast errors. We forecast wholesale onion prices in regulated mandi markets from daily arrivals, past prices and festival calendars. ARIMA, Prophet and LSTM models are compared on 6210 markets over several years.",
+   "authors": [
+    "Ananya Patel",
+    "Sneha Siddiqui",
+    "Fatima Gupta",
+    "Tariq Ansari"
+   ],
+   "year": 2024,
+   "venue": "Agricultural Economics (sample)",
+   "citations": 5,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "price"
+   ]
+  },
+  {
+   "title": "Transformer models for wholesale rice price prediction for smallholders [sample 60]",
+   "abstract": "Accurate price forecasts help farmers decide when and where to sell produce. ARIMA, Prophet and LSTM models are compared on 6766 markets over several years. Supply shocks from unseasonal rain cause the largest forecast errors. We forecast wholesale rice prices in regulated mandi markets from daily arrivals, past prices and festival calendars.",
+   "authors": [
+    "Nikhil Rao",
+    "Karan Reddy"
+   ],
+   "year": 2024,
+   "venue": "Agricultural Economics (sample)",
+   "citations": 5,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "price"
+   ]
+  },
+  {
+   "title": "Forecasting sugarcane mandi prices with deep learning and market arrivals at scale [sample 61]",
+   "abstract": "Adding news sentiment and diesel prices lowers mean absolute percentage error to 8.6%. Supply shocks from unseasonal rain cause the largest forecast errors. We forecast wholesale sugarcane prices in regulated mandi markets from daily arrivals, past prices and festival calendars. ARIMA, Prophet and LSTM models are compared on 12972 markets over several years.",
+   "authors": [
+    "Vikram Gupta",
+    "Vikram Qureshi"
+   ],
+   "year": 2021,
+   "venue": "Agricultural Economics (sample)",
+   "citations": 11,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "price"
+   ]
+  },
+  {
+   "title": "Price volatility prediction for vegetable markets using ARIMA and LSTM for smallholders [sample 62]",
+   "abstract": "Adding news sentiment and diesel prices lowers mean absolute percentage error to 7.3%. We forecast wholesale rice prices in regulated mandi markets from daily arrivals, past prices and festival calendars. Accurate price forecasts help farmers decide when and where to sell produce. ARIMA, Prophet and LSTM models are compared on 5694 markets over several years.",
+   "authors": [
+    "Asha Iyer",
+    "Asha Singh"
+   ],
+   "year": 2021,
+   "venue": "Agricultural Economics (sample)",
+   "citations": 5,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "price"
+   ]
+  },
+  {
+   "title": "Machine learning for agricultural commodity price forecasting from news and arrivals using open data [sample 63]",
+   "abstract": "ARIMA, Prophet and LSTM models are compared on 18301 markets over several years. Adding news sentiment and diesel prices lowers mean absolute percentage error to 8.7%. Accurate price forecasts help farmers decide when and where to sell produce. Supply shocks from unseasonal rain cause the largest forecast errors.",
+   "authors": [
+    "Rohit Patel",
+    "Ananya Reddy"
+   ],
+   "year": 2020,
+   "venue": "Agricultural Economics (sample)",
+   "citations": 4,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "price"
+   ]
+  },
+  {
+   "title": "Transformer models for wholesale tomato price prediction under climate variability [sample 64]",
+   "abstract": "Supply shocks from unseasonal rain cause the largest forecast errors. Adding news sentiment and diesel prices lowers mean absolute percentage error to 4.4%. Accurate price forecasts help farmers decide when and where to sell produce. ARIMA, Prophet and LSTM models are compared on 13971 markets over several years.",
+   "authors": [
+    "Rohit Das",
+    "Asha Iyer",
+    "Ravi Sharma",
+    "Priya Das",
+    "Rohit Das"
+   ],
+   "year": 2023,
+   "venue": "Agricultural Economics (sample)",
+   "citations": 4,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "price"
+   ]
+  },
+  {
+   "title": "Large language model chatbot for farmer advisory in local languages [sample 65]",
+   "abstract": "Retrieval-augmented generation retrieves passages on pests, fertiliser and government schemes before answering. Agronomists rated 93% of answers correct and safe; hallucinations were reduced by citing sources. Speech recognition and text-to-speech let farmers ask in Hindi, Marathi or Telugu by voice. We build a conversational assistant that answers farmers' questions using a large language model grounded in extension manuals.",
+   "authors": [
+    "Vikram Iyer",
+    "Faisal Sharma"
+   ],
+   "year": 2024,
+   "venue": "arXiv (sample)",
+   "citations": 5,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "llm"
+   ]
+  },
+  {
+   "title": "Retrieval-augmented generation for agricultural extension questions [sample 66]",
+   "abstract": "We build a conversational assistant that answers farmers' questions using a large language model grounded in extension manuals. Speech recognition and text-to-speech let farmers ask in Hindi, Marathi or Telugu by voice. We discuss prompt design, evaluation and the risk of wrong advice. Agronomists rated 85% of answers correct and safe; hallucinations were reduced by citing sources.",
+   "authors": [
+    "Ravi Gupta",
+    "Karan Joshi",
+    "Divya Gupta",
+    "Vikram Nair"
+   ],
+   "year": 2023,
+   "venue": "arXiv (sample)",
+   "citations": 4,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "llm"
+   ]
+  },
+  {
+   "title": "Evaluating LLM answers to sugarcane farming queries in Hindi [sample 67]",
+   "abstract": "Retrieval-augmented generation retrieves passages on pests, fertiliser and government schemes before answering. We discuss prompt design, evaluation and the risk of wrong advice. Speech recognition and text-to-speech let farmers ask in Hindi, Marathi or Telugu by voice. Agronomists rated 86% of answers correct and safe; hallucinations were reduced by citing sources.",
+   "authors": [
+    "Zoya Ansari",
+    "Priya Siddiqui",
+    "Faisal Sharma",
+    "Asha Joshi",
+    "Rohit Menon"
+   ],
+   "year": 2023,
+   "venue": "arXiv (sample)",
+   "citations": 13,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "llm"
+   ]
+  },
+  {
+   "title": "Voice assistant with speech recognition and LLMs for smallholder farmers [sample 68]",
+   "abstract": "We build a conversational assistant that answers farmers' questions using a large language model grounded in extension manuals. We discuss prompt design, evaluation and the risk of wrong advice. Agronomists rated 85% of answers correct and safe; hallucinations were reduced by citing sources. Speech recognition and text-to-speech let farmers ask in Hindi, Marathi or Telugu by voice.",
+   "authors": [
+    "Asha Sharma",
+    "Ravi Patel",
+    "Ravi Khan"
+   ],
+   "year": 2024,
+   "venue": "arXiv (sample)",
+   "citations": 11,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "llm"
+   ]
+  },
+  {
+   "title": "Large language model chatbot for farmer advisory in local languages using open data [sample 69]",
+   "abstract": "We build a conversational assistant that answers farmers' questions using a large language model grounded in extension manuals. Agronomists rated 97% of answers correct and safe; hallucinations were reduced by citing sources. We discuss prompt design, evaluation and the risk of wrong advice. Speech recognition and text-to-speech let farmers ask in Hindi, Marathi or Telugu by voice.",
+   "authors": [
+    "Ravi Iyer",
+    "Meera Menon"
+   ],
+   "year": 2023,
+   "venue": "arXiv (sample)",
+   "citations": 6,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "llm"
+   ]
+  },
+  {
+   "title": "Retrieval-augmented generation for agricultural extension questions: a case study [sample 70]",
+   "abstract": "Speech recognition and text-to-speech let farmers ask in Hindi, Marathi or Telugu by voice. We discuss prompt design, evaluation and the risk of wrong advice. Retrieval-augmented generation retrieves passages on pests, fertiliser and government schemes before answering. We build a conversational assistant that answers farmers' questions using a large language model grounded in extension manuals.",
+   "authors": [
+    "Zoya Siddiqui",
+    "Vikram Sharma",
+    "Sameer Sharma",
+    "Sameer Reddy"
+   ],
+   "year": 2025,
+   "venue": "arXiv (sample)",
+   "citations": 5,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "llm"
+   ]
+  },
+  {
+   "title": "Evaluating LLM answers to rice farming queries in Hindi for smallholders [sample 71]",
+   "abstract": "We discuss prompt design, evaluation and the risk of wrong advice. Retrieval-augmented generation retrieves passages on pests, fertiliser and government schemes before answering. Agronomists rated 93% of answers correct and safe; hallucinations were reduced by citing sources. We build a conversational assistant that answers farmers' questions using a large language model grounded in extension manuals.",
+   "authors": [
+    "Imran Siddiqui",
+    "Arjun Siddiqui",
+    "Neha Singh",
+    "Divya Gupta",
+    "Neha Das"
+   ],
+   "year": 2022,
+   "venue": "arXiv (sample)",
+   "citations": 5,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "llm"
+   ]
+  },
+  {
+   "title": "Voice assistant with speech recognition and LLMs for smallholder farmers for smallholders [sample 72]",
+   "abstract": "Agronomists rated 86% of answers correct and safe; hallucinations were reduced by citing sources. We build a conversational assistant that answers farmers' questions using a large language model grounded in extension manuals. Speech recognition and text-to-speech let farmers ask in Hindi, Marathi or Telugu by voice. Retrieval-augmented generation retrieves passages on pests, fertiliser and government schemes before answering.",
+   "authors": [
+    "Priya Khan",
+    "Sameer Sharma",
+    "Nikhil Nair",
+    "Vikram Gupta",
+    "Sameer Das"
+   ],
+   "year": 2024,
+   "venue": "arXiv (sample)",
+   "citations": 5,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "llm"
+   ]
+  },
+  {
+   "title": "Large language model chatbot for farmer advisory in local languages [sample 73]",
+   "abstract": "We build a conversational assistant that answers farmers' questions using a large language model grounded in extension manuals. Speech recognition and text-to-speech let farmers ask in Hindi, Marathi or Telugu by voice. Agronomists rated 92% of answers correct and safe; hallucinations were reduced by citing sources. Retrieval-augmented generation retrieves passages on pests, fertiliser and government schemes before answering.",
+   "authors": [
+    "Karan Qureshi",
+    "Arjun Rao",
+    "Ananya Gupta",
+    "Neha Ansari",
+    "Kavya Qureshi"
+   ],
+   "year": 2024,
+   "venue": "arXiv (sample)",
+   "citations": 6,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "llm"
+   ]
+  },
+  {
+   "title": "Retrieval-augmented generation for agricultural extension questions for smallholders [sample 74]",
+   "abstract": "Retrieval-augmented generation retrieves passages on pests, fertiliser and government schemes before answering. We discuss prompt design, evaluation and the risk of wrong advice. We build a conversational assistant that answers farmers' questions using a large language model grounded in extension manuals. Agronomists rated 88% of answers correct and safe; hallucinations were reduced by citing sources.",
+   "authors": [
+    "Arjun Ansari",
+    "Zoya Nair",
+    "Sneha Reddy",
+    "Arjun Reddy"
+   ],
+   "year": 2025,
+   "venue": "arXiv (sample)",
+   "citations": 4,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "llm"
+   ]
+  },
+  {
+   "title": "Evaluating LLM answers to tomato farming queries in Hindi with explainable AI [sample 75]",
+   "abstract": "We build a conversational assistant that answers farmers' questions using a large language model grounded in extension manuals. Speech recognition and text-to-speech let farmers ask in Hindi, Marathi or Telugu by voice. We discuss prompt design, evaluation and the risk of wrong advice. Retrieval-augmented generation retrieves passages on pests, fertiliser and government schemes before answering.",
+   "authors": [
+    "Priya Joshi",
+    "Rohit Menon"
+   ],
+   "year": 2024,
+   "venue": "arXiv (sample)",
+   "citations": 6,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "llm"
+   ]
+  },
+  {
+   "title": "Voice assistant with speech recognition and LLMs for smallholder farmers under climate variability [sample 76]",
+   "abstract": "We discuss prompt design, evaluation and the risk of wrong advice. Agronomists rated 84% of answers correct and safe; hallucinations were reduced by citing sources. We build a conversational assistant that answers farmers' questions using a large language model grounded in extension manuals. Speech recognition and text-to-speech let farmers ask in Hindi, Marathi or Telugu by voice.",
+   "authors": [
+    "Ananya Joshi",
+    "Zoya Gupta"
+   ],
+   "year": 2025,
+   "venue": "arXiv (sample)",
+   "citations": 8,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "llm"
+   ]
+  },
+  {
+   "title": "Large language model chatbot for farmer advisory in local languages at scale [sample 77]",
+   "abstract": "Speech recognition and text-to-speech let farmers ask in Hindi, Marathi or Telugu by voice. Agronomists rated 96% of answers correct and safe; hallucinations were reduced by citing sources. Retrieval-augmented generation retrieves passages on pests, fertiliser and government schemes before answering. We discuss prompt design, evaluation and the risk of wrong advice.",
+   "authors": [
+    "Divya Das",
+    "Zoya Sharma",
+    "Priya Siddiqui",
+    "Imran Iyer",
+    "Sneha Nair"
+   ],
+   "year": 2022,
+   "venue": "arXiv (sample)",
+   "citations": 4,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "llm"
+   ]
+  },
+  {
+   "title": "Retrieval-augmented generation for agricultural extension questions using open data [sample 78]",
+   "abstract": "Agronomists rated 97% of answers correct and safe; hallucinations were reduced by citing sources. We build a conversational assistant that answers farmers' questions using a large language model grounded in extension manuals. Speech recognition and text-to-speech let farmers ask in Hindi, Marathi or Telugu by voice. Retrieval-augmented generation retrieves passages on pests, fertiliser and government schemes before answering.",
+   "authors": [
+    "Ananya Nair",
+    "Arjun Bose",
+    "Divya Reddy",
+    "Tariq Singh",
+    "Ravi Gupta"
+   ],
+   "year": 2024,
+   "venue": "arXiv (sample)",
+   "citations": 5,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "llm"
+   ]
+  },
+  {
+   "title": "Evaluating LLM answers to chilli farming queries in Hindi in India [sample 79]",
+   "abstract": "Speech recognition and text-to-speech let farmers ask in Hindi, Marathi or Telugu by voice. We discuss prompt design, evaluation and the risk of wrong advice. We build a conversational assistant that answers farmers' questions using a large language model grounded in extension manuals. Agronomists rated 85% of answers correct and safe; hallucinations were reduced by citing sources.",
+   "authors": [
+    "Divya Ansari",
+    "Priya Rao",
+    "Fatima Das",
+    "Kavya Khan",
+    "Fatima Siddiqui"
+   ],
+   "year": 2024,
+   "venue": "arXiv (sample)",
+   "citations": 8,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "llm"
+   ]
+  },
+  {
+   "title": "Voice assistant with speech recognition and LLMs for smallholder farmers with explainable AI [sample 80]",
+   "abstract": "Agronomists rated 94% of answers correct and safe; hallucinations were reduced by citing sources. We discuss prompt design, evaluation and the risk of wrong advice. Retrieval-augmented generation retrieves passages on pests, fertiliser and government schemes before answering. We build a conversational assistant that answers farmers' questions using a large language model grounded in extension manuals.",
+   "authors": [
+    "Nikhil Ansari",
+    "Sneha Bose",
+    "Sneha Joshi",
+    "Arjun Siddiqui",
+    "Asha Gupta"
+   ],
+   "year": 2025,
+   "venue": "arXiv (sample)",
+   "citations": 5,
+   "source": "sample",
+   "url": "",
+   "keywords": [
+    "llm"
+   ]
+  }
+ ]
+}
