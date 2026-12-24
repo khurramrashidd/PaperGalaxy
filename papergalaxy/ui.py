@@ -233,7 +233,7 @@ def services_html() -> str:
 
 def sources_html() -> str:
     rows = []
-    for name, info in sources.SOURCES.items():
+    for name, info in sources.available().items():
         if info["key"] and name in sources.NEEDS_KEY | {"openalex"}:
             ok = sources.has_key(name)
             state = f'<span class="on">{t("ai_on")}</span>' if ok else f'<span class="off">{t("src_needs_key")}</span>'

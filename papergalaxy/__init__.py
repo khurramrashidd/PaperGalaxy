@@ -31,5 +31,5 @@ AUTHOR = {
     "github": "https://github.com/khurramrashidd",
     "linkedin": "https://www.linkedin.com/in/khurramrashidd",
 }
-ATTRIBUTION = ("Paper data from arXiv, OpenAlex, Semantic Scholar, PubMed (NCBI), Europe PMC, Crossref, DOAJ and CORE. "
+ATTRIBUTION = ("Paper data from arXiv, OpenAlex, PubMed (NCBI), Europe PMC, Crossref and DOAJ. "
                "Each paper links back to its source. Thank you to arXiv for use of its open access interoperability.")

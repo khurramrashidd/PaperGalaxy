@@ -12,7 +12,7 @@ from papergalaxy.paper import Paper, merge
 t = ui.t
 ui.warm_up()
 ui.hero(t("ex_title"), t("ex_text"))
-SRC = {k: v["label"] for k, v in sources.SOURCES.items()}
+SRC = {k: v["label"] for k, v in sources.available().items()}
 ss = st.session_state
 ss.setdefault("q_sources", list(sources.DEFAULT))
 ss.setdefault("q_n", 150)

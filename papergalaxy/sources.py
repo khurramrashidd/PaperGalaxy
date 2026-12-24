@@ -41,8 +41,11 @@ SOURCES = {
     "core": {"label": "CORE", "site": "https://core.ac.uk", "key": "CORE_API_KEY", "gap": 1.0,
              "fields": "open-access repositories"},
 }
-DEFAULT = ("arxiv", "openalex", "s2", "europepmc")
+DEFAULT = ("arxiv", "openalex", "crossref", "europepmc")
 NEEDS_KEY = {"core"}  # skipped without a key
+# Off until an agreement allows company use. Semantic Scholar: part of its data is CC BY-NC. CORE: products need a licence.
+# Set the variable to 1 only after you have that permission in writing.
+NEEDS_LICENCE = {"s2": "SEMANTIC_SCHOLAR_LICENSED", "core": "CORE_LICENSED"}
 TTL = 6 * 3600
 ATOM = {"a": "http://www.w3.org/2005/Atom", "arxiv": "http://arxiv.org/schemas/atom"}
 
@@ -335,6 +338,16 @@ def fetch(name: str, query: str, n: int, years=None) -> list[Paper]:
     return [Paper(**p.as_dict()) for p in papers]
 
 
+def licensed(name: str) -> bool:
+    flag = NEEDS_LICENCE.get(name)
+    return not flag or config.get_secret(flag).lower() in ("1", "true", "yes", "on")
+
+
+def available() -> dict[str, dict]:
+    """Sources that may be used, for the pickers and the status list."""
+    return {k: v for k, v in SOURCES.items() if licensed(k)}
+
+
 def search(query: str, sources: tuple[str, ...] = DEFAULT, n: int = 150, years: tuple[int, int] | None = None,
            need_abstract: bool = True, budget=None) -> Result:
     """Search several sources, merge duplicates, keep papers with an abstract.
@@ -345,6 +358,9 @@ def search(query: str, sources: tuple[str, ...] = DEFAULT, n: int = 150, years: 
     found: list[Paper] = []
     for name in sources:
         if name not in FETCH:
+            continue
+        if not licensed(name):
+            status[name] = {"ok": False, "count": 0, "error": "needs a licence"}
             continue
         if name in NEEDS_KEY and not has_key(name):
             status[name] = {"ok": False, "count": 0, "error": "no key"}

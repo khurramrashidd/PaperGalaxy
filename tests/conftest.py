@@ -22,6 +22,7 @@ for p in (ROOT, TESTS):
 
 os.environ["PAPERGALAXY_AI_OFFLINE"] = "1"
 os.environ["PAPERGALAXY_EMBED_OFFLINE"] = "1"
+os.environ["SEMANTIC_SCHOLAR_LICENSED"] = os.environ["CORE_LICENSED"] = "1"  # their clients are tested; off by default
 KEYS = ("POLLINATIONS_API_KEY", "CLOUDFLARE_ACCOUNT_ID", "CLOUDFLARE_API_TOKEN", "GROQ_API_KEY", "GEMINI_API_KEY",
         "OPENALEX_API_KEY", "SEMANTIC_SCHOLAR_API_KEY", "CORE_API_KEY", "NCBI_API_KEY")
 for _k in KEYS:

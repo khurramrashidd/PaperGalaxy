@@ -21,7 +21,7 @@ A product of [Ibtidaa Tech](https://ibtidaatech.com) · *From Beginning to Impac
 | Notebook | PaperGalaxy 1.0 |
 |---|---|
 | Colab only, one hard-coded topic ("quantum machine learning") | A web app: any topic, any year range, 50-400 papers, or your own PDFs / .bib / .ris / .csv |
-| arXiv only | arXiv, OpenAlex, Semantic Scholar, PubMed, Europe PMC, Crossref, DOAJ and CORE, with duplicates merged by DOI or title |
+| arXiv only | arXiv, OpenAlex, PubMed, Europe PMC, Crossref and DOAJ, with duplicates merged by DOI or title |
 | sentence-transformers + PyTorch | The same all-MiniLM-L6-v2 through fastembed (ONNX, no PyTorch), cached per paper; TF-IDF + SVD fallback |
 | Fixed 5 clusters | K-means with the number chosen by silhouette score (or set it), clusters ordered by size so colours are stable |
 | TF-IDF labels | Class-based TF-IDF key terms plus optional AI names and one-line summaries |
@@ -77,7 +77,7 @@ an MCP server.
 - **SDG 9 · Industry, Innovation and Infrastructure**: shows where a field is growing and where gaps may be, which
   speeds up research and innovation.
 - **SDG 17 · Partnerships for the Goals**: built on open-science infrastructure (arXiv, OpenAlex, Europe PMC, DOAJ,
-  CORE, Crossref) and shares its own tools openly, including an MCP server for other AI apps.
+  Crossref) and shares its own tools openly, including an MCP server for other AI apps.
 - **SDG 10 · Reduced Inequalities**: works in Hindi and Urdu, on a phone and with no paid tools, so researchers
   outside big institutions get the same view of the literature.
 
@@ -107,12 +107,10 @@ VS Code: `.vscode/mcp.json` is included. The **MCP tools** page in the app runs 
 |---|---|---|
 | [arXiv API](https://info.arxiv.org/help/api/index.html) | Preprints (one call every 3 s) | No |
 | [OpenAlex](https://openalex.org) | 250M+ works, citations, open-access links | **Free key, required since Feb 2026** |
-| [Semantic Scholar](https://www.semanticscholar.org/product/api) | Papers, citations, TLDRs | Optional (shared pool is often busy) |
 | [PubMed E-utilities](https://www.ncbi.nlm.nih.gov/books/NBK25501/) | Medicine and life sciences | Optional |
 | [Europe PMC](https://europepmc.org/RestfulWebService) | Medicine and life sciences, citations | No |
 | [Crossref](https://www.crossref.org/documentation/retrieve-metadata/rest-api/) | Publisher records with abstracts | No |
 | [DOAJ](https://doaj.org/api/docs) | Open-access journals | No |
-| [CORE](https://core.ac.uk/services/api) | Open-access repositories | Free key |
 | all-MiniLM-L6-v2 via fastembed | Meaning vectors | No |
 | Pollinations → Cloudflare Workers AI → Groq → Gemini | Theme names, answers, reviews, gap ideas | First one needs none |
 
@@ -172,8 +170,9 @@ The first map downloads the MiniLM model (about 90 MB) and compiles UMAP, so it 
 
 - **OpenAlex** (strongly recommended): create a free account at https://openalex.org and copy the key from
   https://openalex.org/settings/api into `OPENALEX_API_KEY`.
-- **Semantic Scholar**: request a key at https://www.semanticscholar.org/product/api → `SEMANTIC_SCHOLAR_API_KEY`.
-- **CORE**: register at https://core.ac.uk/services/api → `CORE_API_KEY`.
+- **Semantic Scholar** and **CORE** are switched off. Part of Semantic Scholar's data is CC BY-NC, and CORE asks for a licence when its
+  data is used in a product. The code is ready: after you have their permission in writing, set `SEMANTIC_SCHOLAR_LICENSED = "1"` or
+  `CORE_LICENSED = "1"` together with `SEMANTIC_SCHOLAR_API_KEY` or `CORE_API_KEY`.
 - **NCBI**: https://account.ncbi.nlm.nih.gov/settings/ → API Key Management → `NCBI_API_KEY`.
 
 ## Settings
@@ -192,7 +191,7 @@ them.
 
 ## Credits
 
-Paper data: arXiv, OpenAlex, Semantic Scholar, NCBI PubMed, Europe PMC, Crossref, DOAJ, CORE. Model:
+Paper data: arXiv, OpenAlex, NCBI PubMed, Europe PMC, Crossref, DOAJ. Model:
 all-MiniLM-L6-v2 (Apache 2.0) via fastembed. UMAP (McInnes et al.), scikit-learn, Plotly, networkx. Fonts: Noto
 Sans, Noto Sans Devanagari, Noto Naskh Arabic (SIL Open Font License).
 

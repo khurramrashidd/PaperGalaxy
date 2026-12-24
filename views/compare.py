@@ -9,7 +9,7 @@ from papergalaxy import sources, ui, viz
 t = ui.t
 ui.hero(t("cp_title"), t("cp_text"))
 ss = st.session_state
-SRC = {k: v["label"] for k, v in sources.SOURCES.items()}
+SRC = {k: v["label"] for k, v in sources.available().items()}
 ss.setdefault("cmp_n", 100)
 ss.setdefault("cmp_src", list(sources.DEFAULT))
 with st.form("cmp"):

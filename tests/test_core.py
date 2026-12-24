@@ -304,3 +304,11 @@ def test_files_exist():
               "assets/logo.svg", "data/sample_papers.json"):
         assert (ROOT / f).exists(), f
     assert os.environ["PAPERGALAXY_EMBED_OFFLINE"] == "1"
+
+
+def test_unlicensed_sources_stay_off(monkeypatch):
+    monkeypatch.setenv("SEMANTIC_SCHOLAR_LICENSED", "")
+    monkeypatch.setenv("CORE_LICENSED", "")
+    assert not {"s2", "core"} & set(sources.available()) and not {"s2", "core"} & set(sources.DEFAULT)
+    res = sources.search("crop", ("s2", "core"), n=20)
+    assert {v["error"] for v in res.status.values()} == {"needs a licence"} and not res.papers

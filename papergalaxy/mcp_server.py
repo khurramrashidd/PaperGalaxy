@@ -32,8 +32,8 @@ Topic = Annotated[str, Field(min_length=3, max_length=200, description="Research
 SourceName = Literal["arxiv", "openalex", "s2", "pubmed", "europepmc", "crossref", "doaj", "core"]
 Size = Annotated[int, Field(ge=20, le=300, description="How many papers to map")]
 INSTRUCTIONS = (
-    "PaperGalaxy maps any research field. search_papers finds papers in arXiv, OpenAlex, Semantic Scholar, PubMed, "
-    "Europe PMC, Crossref, DOAJ and CORE. map_topic groups them into themes by meaning (MiniLM embeddings, UMAP, "
+    "PaperGalaxy maps any research field. search_papers finds papers in arXiv, OpenAlex, PubMed, "
+    "Europe PMC, Crossref and DOAJ. map_topic groups them into themes by meaning (MiniLM embeddings, UMAP, "
     "K-means) and names each theme. find_in_topic does semantic search inside a topic, ask_papers answers a question "
     "with citations to the papers, literature_review drafts a review (APA or IEEE), find_gaps lists related themes that "
     "few papers connect, compare_topics measures how two fields overlap, export_citations gives BibTeX / RIS / APA / "
@@ -188,7 +188,7 @@ def build_server(log_level: str = "INFO") -> MCPServer:
                      mime_type="application/json")
     def source_list() -> dict:
         return {k: {"label": v["label"], "site": v["site"], "covers": v["fields"], "key": v["key"] or None}
-                for k, v in sources.SOURCES.items()}
+                for k, v in sources.available().items()}
 
     @server.resource("papergalaxy://method", name="method", title="How the map is made",
                      description="Embeddings, layout, clustering, theme names and gap scores", mime_type="text/markdown")

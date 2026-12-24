@@ -23,11 +23,11 @@ S: dict[str, dict[str, str]] = {
                      "पहले उद्धृत पेपर पढ़ें और हर संदर्भ जाँचें।",
                      "PaperGalaxy عنوان اور خلاصے پڑھتا ہے، پورے مقالے نہیں۔ موضوعات، جوابات اور جائزے صرف آغاز ہیں: بھروسہ "
                      "کرنے سے پہلے حوالہ دیے گئے مقالے پڑھیں اور ہر حوالہ جانچیں۔"),
-    "attribution": _t("Paper data from arXiv, OpenAlex, Semantic Scholar, PubMed, Europe PMC, Crossref, DOAJ and CORE. "
+    "attribution": _t("Paper data from arXiv, OpenAlex, PubMed, Europe PMC, Crossref and DOAJ. "
                       "Each paper links back to its source. Thank you to arXiv for use of its open access "
-                      "interoperability.", "पेपर डेटा arXiv, OpenAlex, Semantic Scholar, PubMed, Europe PMC, Crossref, DOAJ "
-                      "और CORE से। हर पेपर अपने स्रोत से जुड़ा है। arXiv की खुली पहुँच के लिए धन्यवाद।",
-                      "مقالوں کا ڈیٹا arXiv، OpenAlex، Semantic Scholar، PubMed، Europe PMC، Crossref، DOAJ اور CORE سے۔ "
+                      "interoperability.", "पेपर डेटा arXiv, OpenAlex, PubMed, Europe PMC, Crossref और DOAJ "
+                      "से। हर पेपर अपने स्रोत से जुड़ा है। arXiv की खुली पहुँच के लिए धन्यवाद।",
+                      "مقالوں کا ڈیٹا arXiv، OpenAlex، PubMed، Europe PMC، Crossref اور DOAJ سے۔ "
                       "ہر مقالہ اپنے ذریعے سے جڑا ہے۔ arXiv کی کھلی رسائی کا شکریہ۔"),
     "sec_map": _t("Map", "मैप", "نقشہ"),
     "sec_write": _t("Read & write", "पढ़ें और लिखें", "پڑھیں اور لکھیں"),
@@ -111,11 +111,11 @@ S: dict[str, dict[str, str]] = {
                       "जैसे quantum machine learning, crop disease detection, mRNA vaccines",
                       "جیسے quantum machine learning، crop disease detection، mRNA vaccines"),
     "ex_sources": _t("Sources", "स्रोत", "ذرائع"),
-    "ex_sources_help": _t("arXiv: CS, physics, maths. PubMed and Europe PMC: medicine. OpenAlex, Semantic Scholar, "
-                          "Crossref: every field. DOAJ and CORE: open access.",
-                          "arXiv: CS, भौतिकी, गणित। PubMed और Europe PMC: चिकित्सा। OpenAlex, Semantic Scholar, Crossref: हर "
-                          "क्षेत्र। DOAJ और CORE: ओपन एक्सेस।", "arXiv: CS، طبیعیات، ریاضی۔ PubMed اور Europe PMC: طب۔ OpenAlex، "
-                          "Semantic Scholar، Crossref: ہر میدان۔ DOAJ اور CORE: اوپن ایکسیس۔"),
+    "ex_sources_help": _t("arXiv: CS, physics, maths. PubMed and Europe PMC: medicine. OpenAlex, "
+                          "Crossref: every field. DOAJ: open access.",
+                          "arXiv: CS, भौतिकी, गणित। PubMed और Europe PMC: चिकित्सा। OpenAlex, Crossref: हर "
+                          "क्षेत्र। DOAJ: ओपन एक्सेस।", "arXiv: CS، طبیعیات، ریاضی۔ PubMed اور Europe PMC: طب۔ OpenAlex، "
+                          "Crossref: ہر میدان۔ DOAJ: اوپن ایکسیس۔"),
     "ex_n": _t("Papers", "पेपर", "مقالے"),
     "ex_n_help": _t("More papers make a richer map but take longer.", "ज़्यादा पेपर से मैप बेहतर बनता है पर समय ज़्यादा लगता है।",
                     "زیادہ مقالوں سے نقشہ بہتر بنتا ہے مگر وقت زیادہ لگتا ہے۔"),
@@ -274,9 +274,9 @@ S: dict[str, dict[str, str]] = {
                   "गिनती सिर्फ़ इस मैप के पेपरों की है। नाम जैसे लिखे हैं वैसे मिलाए जाते हैं, इसलिए एक व्यक्ति दो बार दिख सकता है।",
                   "گنتی صرف اس نقشے کے مقالوں کی ہے۔ نام جیسے لکھے ہیں ویسے ملائے جاتے ہیں، اس لیے ایک شخص دو بار دکھ سکتا ہے۔"),
     "au_none": _t("These papers list no authors.", "इन पेपरों में लेखक नहीं दिए गए।", "ان مقالوں میں مصنفین درج نہیں۔"),
-    "au_no_cites": _t("No citation counts for these papers. OpenAlex, Semantic Scholar, Europe PMC and Crossref give them.",
-                      "इन पेपरों की उद्धरण गिनती नहीं है। OpenAlex, Semantic Scholar, Europe PMC और Crossref यह देते हैं।",
-                      "ان مقالوں کی حوالوں کی گنتی نہیں۔ OpenAlex، Semantic Scholar، Europe PMC اور Crossref یہ دیتے ہیں۔"),
+    "au_no_cites": _t("No citation counts for these papers. OpenAlex, Europe PMC and Crossref give them.",
+                      "इन पेपरों की उद्धरण गिनती नहीं है। OpenAlex, Europe PMC और Crossref यह देते हैं।",
+                      "ان مقالوں کی حوالوں کی گنتی نہیں۔ OpenAlex، Europe PMC اور Crossref یہ دیتے ہیں۔"),
     "au_no_pairs": _t("Not enough shared papers among the top authors to draw a network.",
                       "प्रमुख लेखकों के बीच नेटवर्क बनाने लायक साझा पेपर नहीं।", "نمایاں مصنفین کے درمیان نیٹ ورک بنانے لائق مشترکہ مقالے نہیں۔"),
     "au_net_note": _t("Bigger dots: more papers here. Thicker lines: more papers written together. Colour: main theme.",
@@ -403,10 +403,10 @@ S: dict[str, dict[str, str]] = {
     "sdg9": _t("Speeds up research and innovation by showing where a field is growing and where gaps may be.",
                "यह दिखाकर शोध और नवाचार तेज़ करता है कि कोई क्षेत्र कहाँ बढ़ रहा है और कमियाँ कहाँ हो सकती हैं।",
                "یہ دکھا کر تحقیق اور جدت تیز کرتا ہے کہ کوئی میدان کہاں بڑھ رہا ہے اور خلا کہاں ہو سکتے ہیں۔"),
-    "sdg17": _t("Builds on open science partnerships (arXiv, OpenAlex, Europe PMC, DOAJ, CORE) and shares its own tools "
-                "openly, including an MCP server.", "खुले विज्ञान की साझेदारियों (arXiv, OpenAlex, Europe PMC, DOAJ, CORE) पर "
+    "sdg17": _t("Builds on open science partnerships (arXiv, OpenAlex, Europe PMC, DOAJ) and shares its own tools "
+                "openly, including an MCP server.", "खुले विज्ञान की साझेदारियों (arXiv, OpenAlex, Europe PMC, DOAJ) पर "
                 "बना है और अपने टूल, MCP सर्वर समेत, खुले में साझा करता है।", "کھلی سائنس کی شراکتوں (arXiv، OpenAlex، Europe "
-                "PMC، DOAJ، CORE) پر بنا ہے اور اپنے ٹولز، MCP سرور سمیت، کھلے عام بانٹتا ہے۔"),
+                "PMC، DOAJ) پر بنا ہے اور اپنے ٹولز، MCP سرور سمیت، کھلے عام بانٹتا ہے۔"),
     "sdg10": _t("Works in Hindi and Urdu and on a phone, so researchers outside big institutions get the same view.",
                 "हिंदी और उर्दू में और फ़ोन पर चलता है, ताकि बड़े संस्थानों के बाहर के शोधकर्ताओं को भी वही नज़र मिले।",
                 "ہندی اور اردو میں اور فون پر چلتا ہے، تاکہ بڑے اداروں سے باہر کے محققین کو بھی وہی منظر ملے۔"),
