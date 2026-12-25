@@ -197,3 +197,8 @@ Sans, Noto Sans Devanagari, Noto Naskh Arabic (SIL Open Font License).
 
 Built by [Khurram Rashid](https://github.com/khurramrashidd) · [Ibtidaa Tech](https://ibtidaatech.com) ·
 [LinkedIn](https://www.linkedin.com/company/ibtidaatech/) · [YouTube](https://www.youtube.com/@IbtidaaTech)
+
+## Licence
+
+© 2026 Ibtidaa Tech. All rights reserved. The code is here to read. To use, copy or change it, ask ibtidaatech@gmail.com
+first. Parts made by others keep their own licences. See [LICENSE](LICENSE).
